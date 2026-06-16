@@ -1,0 +1,9 @@
+metric,value
+ratings,5297.0
+users,281.0
+books_with_ratings,498.0
+book_metadata_rows,494.0
+user_metadata_rows,281.0
+rating_mean,7.965
+rating_median,8.0
+rating_matrix_density,0.03785

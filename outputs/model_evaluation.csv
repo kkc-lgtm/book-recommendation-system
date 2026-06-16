@@ -1,0 +1,8 @@
+metric,value
+catalog_size,498.0
+popular_top_50_catalog_coverage,0.1004
+popular_top_50_average_rating,9.0
+personalized_top_n_catalog_coverage,0.0201
+personalized_top_n_average_rating,8.225
+personalized_recommendations_with_metadata,10.0
+metadata_match_rate,0.992

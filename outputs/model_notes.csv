@@ -1,0 +1,5 @@
+item,value
+selected_user_id,11676
+popularity_model,Bayesian weighted average using rating count and mean rating
+personalized_model,Item-item cosine similarity on the user-book rating matrix
+implicit_zero_ratings,Excluded during sampling; only explicit ratings > 0 are used
